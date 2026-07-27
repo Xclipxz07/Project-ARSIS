@@ -1,0 +1,14 @@
+SpeechRecognition
+ollama
+opencv-python
+Pillow
+edge-tts
+pygame
+pyautogui
+psutil
+requests
+beautifulsoup4
+ddgs
+watchdog
+faster-whisper
+pyinstaller

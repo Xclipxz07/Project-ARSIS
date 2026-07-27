@@ -1,0 +1,15 @@
+{
+  "network": {
+    "thinkpad_ip": "192.168.0.100",
+    "mac_ip": "192.168.0.102",
+    "local_host": "http://localhost:11434"
+  },
+  "models": {
+    "vision_model": "gemma4:e2b",
+    "whisper_model": "base.en"
+  },
+  "voice": {
+    "tts_voice": "en-US-EmmaNeural",
+    "tts_rate": "+15%"
+  }
+}
