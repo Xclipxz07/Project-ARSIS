@@ -1,57 +1,46 @@
-# Arsis: The Local Multimodal AI Assistant
+# Arsis — Private Desktop AI Companion (by Apex Innovation)
 
-Arsis is a powerful, voice-activated AI assistant designed to act as your personal "Jarvis" on your desktop. Built entirely on local processing (via Ollama), it offers unmatched privacy while providing deep integration with your operating system.
+**Arsis** is a 100% local, voice-native, multimodal desktop AI assistant built with a native Apple Liquid Glass HUD. Powered locally via **Ollama**, **Whisper**, **Kokoro Neural TTS**, **ChromaDB**, **Universal App-MCP**, and **OpenClaw** skills — your voice, screen context, and memory stay completely on your machine.
 
-## 🚀 Features
+---
 
-* **100% Local & Private**: Powered by local LLMs (like Gemma4/E2B via Ollama). Your voice, screenshots, and data never leave your home network.
-* **Multimodal Vision**: Arsis can "see" your screen or use your webcam to analyze what you are looking at and assist you in real-time.
-* **Hands-free Voice Control**: Features premium neural text-to-speech (Edge TTS) and lightning-fast local speech recognition (Faster Whisper).
-* **System Automation**: Tell Arsis to open applications, click on coordinates, type text, or monitor folders for changes.
-* **Network Matrix Offloading**: Run the heavy AI processing on a powerful remote PC (like a ThinkPad desktop) while talking to Arsis on a lightweight laptop.
+## Demo Video
 
-## 🛠️ Prerequisites
+https://github.com/Xclipxz07/Project-ARSIS/raw/main/Arsis_Demo_Promo.mp4
 
-Before running Arsis, you need to install [Ollama](https://ollama.com/) and pull the necessary models:
+*(Direct download: [Arsis_Demo_Promo.mp4](https://github.com/Xclipxz07/Project-ARSIS/releases/download/v2.1.0/Arsis_Demo_Promo.mp4))*
 
-```bash
-# Pull the default vision/text model
-ollama run gemma4:e2b
-```
+---
 
-## 📦 Installation
+## Download & Install (Zero Python / Zero Internet Required)
 
-1. Clone this repository to your local machine.
-2. Install the required Python dependencies:
+### macOS Standalone Installer (`Apple Silicon`)
+Download the latest release installer directly from GitHub Releases:
+
+- **[Download Arsis-Installer.pkg (v2.1.0 — 1.39 GB)](https://github.com/Xclipxz07/Project-ARSIS/releases/download/v2.1.0/Arsis-Installer.pkg)**
+- **[All Releases](https://github.com/Xclipxz07/Project-ARSIS/releases/latest)**
+
+> **What is bundled inside `Arsis-Installer.pkg`?**  
+> Embedded `Python3.framework`, all required desktop & AI runtime packages, local **Whisper (`small.en`)**, **Kokoro ONNX Voice (`bf_isabella`)**, **ChromaDB (`all-MiniLM-L6-v2`)**, Liquid Glass HUD app (`/Applications/Arsis.app`), **Ask Arsis** Finder/Context Service, and pre-installed **Jarvis Core + ClawHub skills**.
+
+---
+
+## Quick Setup for End Users
+
+1. **Install [Ollama](https://ollama.com/)** and pull your local model:
    ```bash
-   pip install -r requirements.txt
+   ollama pull gemma4:e2b
    ```
-3. Update the `config.json` file with your specific IP addresses (if using the remote matrix feature) and preferred models.
+   *(Or any local vision/tool model you prefer inside Ollama.)*
+2. **Double-click `Arsis-Installer.pkg`** to install `/Applications/Arsis.app`.
+3. **Launch Arsis** from Applications or Spotlight (`Cmd + Space` → `Arsis`), or trigger anywhere with:
+   - **`Hey Arsis`** (hands-free wake word)
+   - **`Option + Space`** (global HUD shortcut)
+   - **Right-click → Services → `Ask Arsis`** (on-screen vision assistant)
+4. On first use, allow **Microphone**, **Screen Recording**, and **Automation (Messages / Contacts / Notes)** when prompted by macOS.
 
-## 🏃‍♂️ Usage
+---
 
-You can start the assistant by running the main module:
-
-```bash
-python src/main.py
-```
-
-Upon starting, you will be prompted to select your computing core (Local or Remote Matrix) and your preferred microphone. 
-
-### Commands & Modes
-- **Chat Mode**: Type directly to Arsis or press `Enter` on an empty prompt to speak.
-- **Conversation Mode**: Say *"conversation mode"* to go completely hands-free. Arsis will continuously listen and respond.
-- **Action Triggers**: Use words like `"open"`, `"search"`, `"screenshot"`, or `"system status"` to trigger physical computer interactions.
-
-## 🏗️ Building the Executable
-
-If you want to package Arsis into a single, standalone executable that doesn't require users to install Python, run the provided build script:
-
-```bash
-python build.py
-```
-
-This will use PyInstaller to generate an executable file in the `dist/` directory.
-
-## 🛡️ Privacy & Security
-Arsis is built with privacy in mind. Because it utilizes local models through Ollama, no data is sent to cloud APIs (like OpenAI or Google). Web search tools (DuckDuckGo) and web scraping do fetch external data, but the processing of that data happens on your machine.
+### Links
+- **Apex Innovation Website**: [xclipxz07.github.io/Portfolio/apex](https://xclipxz07.github.io/Portfolio/apex/)
+- **Releases & Installers**: [github.com/Xclipxz07/Project-ARSIS/releases](https://github.com/Xclipxz07/Project-ARSIS/releases)
