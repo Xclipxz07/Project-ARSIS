@@ -8,7 +8,7 @@
 
 https://github.com/Xclipxz07/Project-ARSIS/raw/main/Arsis_Demo_Promo.mp4
 
-*(Direct download: [Arsis_Demo_Promo.mp4](https://github.com/Xclipxz07/Project-ARSIS/releases/download/v3.1.1/Arsis_Demo_Promo.mp4))*
+*(Direct download: [Arsis_Demo_Promo.mp4](https://github.com/Xclipxz07/Project-ARSIS/releases/download/v3.1.2/Arsis_Demo_Promo.mp4))*
 
 ---
 
@@ -17,7 +17,7 @@ https://github.com/Xclipxz07/Project-ARSIS/raw/main/Arsis_Demo_Promo.mp4
 ### macOS Standalone Installer (`Apple Silicon`)
 Download the latest release installer directly from GitHub Releases:
 
-- **[Download Arsis-Installer.pkg (v3.1.1 — 1.39 GB)](https://github.com/Xclipxz07/Project-ARSIS/releases/download/v3.1.1/Arsis-Installer.pkg)**
+- **[Download Arsis-Installer.pkg (v3.1.2 — 1.39 GB)](https://github.com/Xclipxz07/Project-ARSIS/releases/download/v3.1.2/Arsis-Installer.pkg)**
 - **[All Releases](https://github.com/Xclipxz07/Project-ARSIS/releases/latest)**
 
 > **What is bundled inside `Arsis-Installer.pkg`?**  
